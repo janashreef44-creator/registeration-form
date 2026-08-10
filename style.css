@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+    background-color: rgb(70, 43, 123);
+}
+
+img {
+    float: left;
+    margin-right: 50px;
+}
+
+form {
+    width: 450px;
+}
+
+h1 {
+    font-family: Georgia;
+}
+
+hr {
+    border: 1px solid rgb(0, 0, 0);
+}
+
+input, textarea {
+    padding: 5px;
+}
